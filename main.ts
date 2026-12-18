@@ -9,6 +9,16 @@
 // Forty-seven tabs is precise, petty, and instantly recognizable.
 // Two video calls plus a dog upload is a workload, not a mystery.
 // The scare quotes around quick carry the resentment of the house.
+// Blinking lights at midnight are this router's tired eyes,
+// and every household treats it like an appliance with no feelings.
+// It carried meetings, homework, games, and a parade of updates,
+// then got blamed the moment its knees finally buckled.
+// Fainting gives it a body, a limit, and a very human excuse.
+// The dog upload is the final straw because it was never urgent,
+// yet somehow it had to happen in the highest resolution possible.
+// A router that faints can wake up forgiven; a dead one gets replaced.
+// That small mercy is why the line chooses collapse over death.
+// Everyone has overloaded something and then acted surprised.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
