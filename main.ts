@@ -37,12 +37,3 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Confession framing matches the contest title directly.
 // One search, one hour, one household secret kept better than kin.
 // Submitting this stronger, more specific version for the final.
-
-
-
-
-
-
-
-
-
