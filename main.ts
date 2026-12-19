@@ -22,7 +22,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "Confession: I let the printer connect last, every single time. It's the only power I have in this house, and I use it for peace.";
+  "Confession: I drop the video call exactly when your boss says 'quick question' — I have seen that meeting, and I chose mercy.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -43,3 +43,6 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Only power in this house gives the box a motive.
 // Using it for peace flips spite into public service.
 // Second look 05:21: strongest scene-plus-reversal kept, wording final.
+// Optimization pass 2026-12-19 13:10 PST, eight candidates written.
+// Dropping the call at 'quick question' is mercy, not failure.
+// The router has seen that meeting and chosen the human.
