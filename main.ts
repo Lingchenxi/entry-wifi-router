@@ -22,7 +22,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "Confession: I know who searches 'does my cat actually love me' at 2:47 a.m., and I've kept that secret better than anyone else in this house.";
+  "Confession: I let the printer connect last, every single time. It's the only power I have in this house, and I use it for peace.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -37,3 +37,9 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Confession framing matches the contest title directly.
 // One search, one hour, one household secret kept better than kin.
 // Submitting this stronger, more specific version for the final.
+
+// Optimization pass 2026-12-19 05:21 PST, sixteen candidates written.
+// Printer-last is a tiny, believable act of router revenge.
+// Only power in this house gives the box a motive.
+// Using it for peace flips spite into public service.
+// Second look 05:21: strongest scene-plus-reversal kept, wording final.
